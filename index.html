@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nusantara Stories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- MAIN MAP PAGE -->
+  <div id="map-page" class="page active">
+
+    <div class="map-container">
+      <img src="images/map.png" alt="Map of Indonesia" class="map-image" id="indonesia-map" />
+
+      <!-- Clickable region circles -->
+      <button class="region-btn" id="btn-sumut" data-region="sumut" style="top:28%; left:18%;" 
+        onclick="openStory('sumut')">
+</button>
+      <button class="region-btn" id="btn-sumbar" data-region="sumbar" style="top:50%; left:25%;" 
+        onclick="openStory('sumbar')">
+</button>
+      <button class="region-btn" id="btn-kalbar" data-region="kalbar" style="top:35%; left:40%;" 
+        onclick="openStory('kalbar')">
+</button>
+      <button class="region-btn" id="btn-jateng" data-region="jateng" style="top:60%; left:45%;" 
+        onclick="openStory('jateng')">
+</button>
+      <button class="region-btn" id="btn-papua" data-region="papua" style="top:50%; left:80%;" 
+        onclick="openStory('papua')">
+</button>
+    </div>
+
+    <div class="map-footer">
+      <p>Explore Indonesia's cultural story — click the red button to begin your story</p>
+    </div>
+  </div>
+
+  <!-- FLIPBOOK PAGE -->
+  <div id="flipbook-page" class="page">
+  <button id="translate-btn" onclick="translateToBahasa()">Translate to Bahasa Indonesia</button>
+
+  <button id="dict-icon-btn"></button>
+
+  <div class="flipbook-header">
+    <button id="back-btn" onclick="goBack()">← Back to Map</button>
+  </div>
+
+  <div class="flipbook-wrapper">
+    <button class="nav-btn prev-btn" id="prev-btn" onclick="prevPage()">&#8249;</button>
+    
+   <div class="book-container" id="book-container"></div>
+    
+    <button class="nav-btn next-btn" id="next-btn" onclick="nextPage()">&#8250;</button>
+  </div>
+</div>
+
+
+  <!-- DICTIONARY POPUP -->
+  <div id="dict-popup" class="dict-popup hidden">
+    <div class="dict-popup-inner">
+      <button class="dict-close" onclick="closeDictionary()">✕</button>
+      <div class="dict-word" id="dict-word"></div>
+      <div class="dict-translation" id="dict-translation"></div>
+      <div class="dict-definition" id="dict-definition"></div>
+    </div>
+  </div>
+  <div id="dict-overlay" class="dict-overlay hidden" onclick="closeDictionary()"></div>
+
+  <script src="js/stories.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
