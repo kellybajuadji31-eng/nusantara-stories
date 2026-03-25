@@ -422,6 +422,12 @@ body {
   to   { opacity: 1; transform: translateY(0); }
 }
 
+/* This hides the hard-coded corner peel effect */
+.p-corner, .turn-page-corner, .hard-corner {
+    display: none !important;
+    visibility: hidden !important;
+}
+
 /* CHANGE # to . for Papua Story Image Links */
 .papua-cover { background-image: url('../stories/papua/coverpapua.png'); }
 .papua-page1 { background-image: url('../stories/papua/papua1.png'); }
